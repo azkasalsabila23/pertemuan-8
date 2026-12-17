@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #302b27;
+  background: #f5f1eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button, input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 42px 18px;
+  background:
+    radial-gradient(circle at 12% 15%, #e8ded0 0, transparent 28%),
+    radial-gradient(circle at 90% 85%, #e5d9ca 0, transparent 30%),
+    #f5f1eb;
+}
+
+.todo-card {
+  width: min(100%, 650px);
+  background: #fffdfa;
+  border: 1px solid #e9e1d7;
+  border-radius: 24px;
+  padding: 38px;
+  box-shadow: 0 24px 70px rgba(75, 55, 36, .10);
+}
+
+.heading {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #9a7654;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 {
+  margin: 9px 0 7px;
+  font: 800 36px 'Manrope', sans-serif;
+}
+
+.heading p {
+  color: #8b8177;
+  margin: 0;
+  font-size: 14px;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #e7ded3;
+  background: #faf7f2;
+  border-radius: 12px;
+  padding: 14px 16px;
+  outline: none;
+}
+
+.todo-form input:focus {
+  border-color: #a98460;
+}
+
+.todo-form button {
+  border: 0;
+  border-radius: 12px;
+  padding: 0 20px;
+  color: white;
+  background: #806044;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background: #684b34;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 25px 0 30px;
+}
+
+.summary div {
+  background: #f7f2eb;
+  border: 1px solid #eee5da;
+  border-radius: 13px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.summary strong {
+  font: 800 23px 'Manrope', sans-serif;
+  color: #6f5037;
+}
+
+.summary span {
+  font-size: 11px;
+  color: #92877b;
+}
+
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.list-heading h2 {
+  font: 700 17px 'Manrope', sans-serif;
+  margin: 0;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+  background: #f4eee6;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.filter {
+  border: 0;
+  background: transparent;
+  color: #897d70;
+  border-radius: 7px;
+  padding: 7px 10px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.filter.active {
+  color: white;
+  background: #806044;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 2px;
+  border-bottom: 1px solid #f0ebe4;
+}
+
+.todo-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.todo-label input {
+  width: 17px;
+  height: 17px;
+  accent-color: #806044;
+  cursor: pointer;
+}
+
+.todo-text {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.todo-text.completed {
+  color: #aaa198;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  border: 0;
+  background: #f8eeea;
+  color: #a45e4d;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #f1ded7;
+}
+
+.empty-state {
+  text-align: center;
+  color: #a69a8d;
+  background: #faf7f2;
+  border: 1px dashed #e5dbcf;
+  border-radius: 13px;
+  padding: 28px 12px;
+  font-size: 13px;
+}
+
+footer {
+  border-top: 1px solid #f0ebe4;
+  margin-top: 26px;
+  padding-top: 18px;
+  text-align: center;
+  color: #b0a69b;
+  font-size: 11px;
+}
+
+@media (max-width: 520px) {
+  .todo-card {
+    padding: 25px 19px;
+  }
+
+  h1 {
+    font-size: 31px;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+
+  .todo-form button {
+    padding: 13px;
+  }
+
+  .list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
